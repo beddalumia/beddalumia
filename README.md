@@ -20,7 +20,8 @@ Down here, you can find links to my science web profiles, as well as some pinned
 [![Bluesky Badge](https://img.shields.io/badge/-Bluesky-3686f7?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/gbellomia.bsky.social)
 
 </div>
-  
+
+<!--
 ### Main activity as a PhD student in the [Quantum Condensed Matter Physics LAB @ SISSA](https://github.com/QcmPlab)
 
 <a href="https://github.com/EDIpack/EDIpack">
@@ -47,7 +48,7 @@ Down here, you can find links to my science web profiles, as well as some pinned
 <a href="https://github.com/beddalumia/TriesteNext2023">
   <img align="center" src="https://bellomia-readme-stats.vercel.app/api/pin/?username=beddalumia&repo=TriesteNext2023" />
 </a>
-
+-->
 ######
 
 <!-- <a href="https://github.com/beddalumia/MOTTlab">
@@ -58,13 +59,14 @@ Down here, you can find links to my science web profiles, as well as some pinned
   <img align="center" src="https://bellomia-readme-stats.vercel.app/api/pin/?username=QcmPlab&repo=HoneyTools" />
 </a>  -->
 
+<!--
 ### Programming language statistics
 
 <a>
   <img align="center" src="https://bellomia-readme-stats.vercel.app/api/top-langs/?username=beddalumia&langs_count=10&layout=compact&exclude_repo=readme-stats,PythTB,LearningWolfram_Adalta,CDMFT-MOTT-ENTANGLEMENT,MSCA_2025&hide=tex,javascript,css,html&theme=graywhite&hide_title=true"
 </a>
 
-
+-->
 
 
 
