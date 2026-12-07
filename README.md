@@ -1,4 +1,4 @@
-![Hello there!](assets/hello_there_ben.gif)
+![Hello there!](assets/hello_there_obi.gif)
 
 I am a postdoctoral researcher in the Computational Materials Science group at the Technische Universität Wien ([**@tuwien-cms**](https://github.com/tuwien-cms)).     
 Since my PhD years, my main activity has revolved around the **_quantum information theory of strongly correlated electrons_**, but I am also broadly interested in: 
